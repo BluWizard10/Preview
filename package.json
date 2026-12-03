@@ -1,0 +1,22 @@
+{
+  "name": "net.bluwizard.preview",
+  "version": "0.0.1",
+  "displayName": "BluWizard LABS - Preview",
+  "unity": "6000.0",
+  "description": "Lighting Preview Scene for basic Avatar Creation.",
+  "changelogUrl": "",
+  "documentationUrl": "",
+  "gitDependencies": {},
+  "vpmDependencies": {},
+  "author": {
+    "name": "BluWizard",
+    "email": "17975114+BluWizard10@users.noreply.github.com",
+    "url": "https://vpm.bluwizard.net"
+  },
+  "legacyFolders": {},
+  "legacyFiles": {},
+  "legacyPackages": [
+    "net.bluwizard.source"
+  ],
+  "hideInEditor": false
+}
