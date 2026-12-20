@@ -2302,6 +2302,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8378148582594283963}
     m_Modifications:
+    - target: {fileID: 2117275503438269625, guid: 83082749a66eca748893836436f50f45, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3275952300103456769, guid: 83082749a66eca748893836436f50f45, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 71c144005082cc046ba655e797ad1606, type: 2}
     - target: {fileID: 3924457383814101460, guid: 83082749a66eca748893836436f50f45, type: 3}
       propertyPath: m_Name
       value: BL Office Light L2M ALT (1)
@@ -2344,6 +2352,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4412869706782188398, guid: 83082749a66eca748893836436f50f45, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5103772673192412970, guid: 83082749a66eca748893836436f50f45, type: 3}
+      propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
@@ -2802,6 +2814,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2282312470116836930}
     m_Modifications:
+    - target: {fileID: 2117275503438269625, guid: 83082749a66eca748893836436f50f45, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3275952300103456769, guid: 83082749a66eca748893836436f50f45, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 71c144005082cc046ba655e797ad1606, type: 2}
     - target: {fileID: 3924457383814101460, guid: 83082749a66eca748893836436f50f45, type: 3}
       propertyPath: m_Name
       value: BL Office Light L2M ALT (1)
@@ -2844,6 +2864,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4412869706782188398, guid: 83082749a66eca748893836436f50f45, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5103772673192412970, guid: 83082749a66eca748893836436f50f45, type: 3}
+      propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
@@ -3112,6 +3136,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8378148582594283963}
     m_Modifications:
+    - target: {fileID: 2117275503438269625, guid: 83082749a66eca748893836436f50f45, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3275952300103456769, guid: 83082749a66eca748893836436f50f45, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 71c144005082cc046ba655e797ad1606, type: 2}
     - target: {fileID: 3924457383814101460, guid: 83082749a66eca748893836436f50f45, type: 3}
       propertyPath: m_Name
       value: BL Office Light L2M ALT
@@ -3156,6 +3188,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5103772673192412970, guid: 83082749a66eca748893836436f50f45, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3174,6 +3210,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6461864515486351467}
     m_Modifications:
+    - target: {fileID: 2117275503438269625, guid: 83082749a66eca748893836436f50f45, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3275952300103456769, guid: 83082749a66eca748893836436f50f45, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 71c144005082cc046ba655e797ad1606, type: 2}
     - target: {fileID: 3924457383814101460, guid: 83082749a66eca748893836436f50f45, type: 3}
       propertyPath: m_Name
       value: BL Office Light L2M ALT (1)
@@ -3216,6 +3260,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4412869706782188398, guid: 83082749a66eca748893836436f50f45, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5103772673192412970, guid: 83082749a66eca748893836436f50f45, type: 3}
+      propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
@@ -4116,6 +4164,9 @@ PrefabInstance:
       addedObject: {fileID: 7126253027415079859}
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: fd267bf32e0cbdd45836e92c890d1ab9, type: 3}
       insertIndex: -1
+      addedObject: {fileID: 8579198371283046910}
+    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: fd267bf32e0cbdd45836e92c890d1ab9, type: 3}
+      insertIndex: -1
       addedObject: {fileID: 3068988646186346422}
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: fd267bf32e0cbdd45836e92c890d1ab9, type: 3}
       insertIndex: -1
@@ -4160,6 +4211,68 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -5689497025728883735, guid: fd267bf32e0cbdd45836e92c890d1ab9, type: 3}
+--- !u!1001 &6567639010709461786
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 6050506520991644018}
+    m_Modifications:
+    - target: {fileID: 520375536871941797, guid: d4bf143c6e77a044eab39e3716ebc13b, type: 3}
+      propertyPath: m_Name
+      value: AL Spectrum Plane
+      objectReference: {fileID: 0}
+    - target: {fileID: 3182813023827544804, guid: d4bf143c6e77a044eab39e3716ebc13b, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3182813023827544804, guid: d4bf143c6e77a044eab39e3716ebc13b, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 9.495
+      objectReference: {fileID: 0}
+    - target: {fileID: 3182813023827544804, guid: d4bf143c6e77a044eab39e3716ebc13b, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 2.0000002
+      objectReference: {fileID: 0}
+    - target: {fileID: 3182813023827544804, guid: d4bf143c6e77a044eab39e3716ebc13b, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3182813023827544804, guid: d4bf143c6e77a044eab39e3716ebc13b, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3182813023827544804, guid: d4bf143c6e77a044eab39e3716ebc13b, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3182813023827544804, guid: d4bf143c6e77a044eab39e3716ebc13b, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3182813023827544804, guid: d4bf143c6e77a044eab39e3716ebc13b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3182813023827544804, guid: d4bf143c6e77a044eab39e3716ebc13b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 3182813023827544804, guid: d4bf143c6e77a044eab39e3716ebc13b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 180
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: d4bf143c6e77a044eab39e3716ebc13b, type: 3}
+--- !u!4 &8579198371283046910 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3182813023827544804, guid: d4bf143c6e77a044eab39e3716ebc13b, type: 3}
+  m_PrefabInstance: {fileID: 6567639010709461786}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &7102585507845799096
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4416,6 +4529,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2282312470116836930}
     m_Modifications:
+    - target: {fileID: 2117275503438269625, guid: 83082749a66eca748893836436f50f45, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3275952300103456769, guid: 83082749a66eca748893836436f50f45, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 71c144005082cc046ba655e797ad1606, type: 2}
     - target: {fileID: 3924457383814101460, guid: 83082749a66eca748893836436f50f45, type: 3}
       propertyPath: m_Name
       value: BL Office Light L2M ALT
@@ -4458,6 +4579,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4412869706782188398, guid: 83082749a66eca748893836436f50f45, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5103772673192412970, guid: 83082749a66eca748893836436f50f45, type: 3}
+      propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
@@ -4540,6 +4665,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6461864515486351467}
     m_Modifications:
+    - target: {fileID: 2117275503438269625, guid: 83082749a66eca748893836436f50f45, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3275952300103456769, guid: 83082749a66eca748893836436f50f45, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 71c144005082cc046ba655e797ad1606, type: 2}
     - target: {fileID: 3924457383814101460, guid: 83082749a66eca748893836436f50f45, type: 3}
       propertyPath: m_Name
       value: BL Office Light L2M ALT
@@ -4582,6 +4715,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4412869706782188398, guid: 83082749a66eca748893836436f50f45, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5103772673192412970, guid: 83082749a66eca748893836436f50f45, type: 3}
+      propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []

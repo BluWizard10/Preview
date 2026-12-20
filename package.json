@@ -1,6 +1,6 @@
 {
   "name": "net.bluwizard.preview",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "displayName": "BluWizard LABS - Preview",
   "unity": "6000.0",
   "description": "Lighting Preview Scene for basic Avatar Creation.",
